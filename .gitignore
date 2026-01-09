@@ -1,0 +1,5 @@
+# Binaries
+case-study/bin/*
+
+# Profiles
+case-study/profiles/*
